@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.git/
+.gitignore
+data/
+accuracy_vs_k.png
+imposter_metrics.png
